@@ -24,6 +24,10 @@ Requires a C++11 compiler and Make.
 See each project's README for details.
 
 ## Team and credit
-Built by a team for [course name] at [school], [semester]. Each project README explains my part.
+Built by a team for ET-580 at Queensborough Community College, Fall 2025.
 
-The original work was done in a course repository, so this repo's commit history does not show individual contributions.
+The original work was done in a course repository, so this repo's commit history does not show individual contributions. Each project's tracker records who did what:
+
+- [Project 1 tracker](./Project_1/tracker.csv)
+- [Project 2 tracker](./Project_2/tracker.csv)
+- [Project 3 tracker](./Project_3/tracker.csv)
