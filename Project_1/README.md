@@ -23,17 +23,17 @@ A resizable character array built from scratch in C++, similar to a simple `std:
 Classes, constructors and destructors, `new` and `delete[]`, pointers, two-pointer algorithms, file handling
 
 ## Run it
+Requires a C++11 compiler and Make. From the main repository folder:
+
     cd Project_1
     make
-    ./[program name]
+    ./prog
 
 ## Known limitations
 - `resize()` may not allocate enough memory when growing to more than twice the current capacity
 - The parameterized constructor is declared but not implemented
 
-## My part
-[What you built]
-
-See [the contributions file](./[file name]) for the full team breakdown.
+## Team contributions
+Built by a team for ET-580 at Queensborough Community College, Fall 2025. See the [project tracker](./tracker.csv) for who did what.
 
 [← Back to all projects](../README.md)
