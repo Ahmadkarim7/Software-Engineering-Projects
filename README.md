@@ -28,6 +28,6 @@ Built by a team for ET-580 at Queensborough Community College, Fall 2025.
 
 The original work was done in a course repository, so this repo's commit history does not show individual contributions. Each project's tracker records who did what:
 
-- [Project 1 tracker](./Project_1/tracker.csv)
-- [Project 2 tracker](./Project_2/tracker.csv)
-- [Project 3 tracker](./Project_3/tracker.csv)
+- [Project 1 tracker](./Project_1/issue_tracker.csv)
+- [Project 2 tracker](./Project_2/issue_tracker.csv)
+- [Project 3 tracker](./Project_3/issue_tracker.csv)
