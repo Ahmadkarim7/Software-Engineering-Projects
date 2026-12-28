@@ -34,6 +34,6 @@ Requires a C++11 compiler and Make. From the main repository folder:
 - The parameterized constructor is declared but not implemented
 
 ## Team contributions
-Built by a team for ET-580 at Queensborough Community College, Fall 2025. See the [project tracker](./tracker.csv) for who did what.
+Built by a team for ET-580 at Queensborough Community College, Fall 2025. See the [project tracker](./issue_tracker.csv) for who did what.
 
 [← Back to all projects](../README.md)
