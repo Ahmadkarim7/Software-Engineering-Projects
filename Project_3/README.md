@@ -49,6 +49,6 @@ The program opens with this menu:
 - Athlete and exercise records can get out of sync at the enrollment limit
 
 ## Team contributions
-Built by a team for ET-580 at Queensborough Community College, Fall 2025. See the [project tracker](./tracker.csv) for who did what.
+Built by a team for ET-580 at Queensborough Community College, Fall 2025. See the [project tracker](./issue_tracker.csv) for who did what.
 
 [← Back to all projects](../README.md)
